@@ -34,6 +34,8 @@
       --accent-strong: #962F1E;
       --accent-soft: #F8E8E4;
       --gold: #7D6A2A;
+      --mayu-leg: #14171A;
+      --mayu-y: #3E7C99;
       --chip-a-fg: #8E2E1E;  --chip-a-bg: #F6E3DE;
       --chip-b-fg: #2E4A7A;  --chip-b-bg: #E3EAF4;
       --chip-pre-fg: #3E6B45; --chip-pre-bg: #E3EEE4;
@@ -57,6 +59,8 @@
         --accent-strong: #F09A88;
         --accent-soft: #3A1F1A;
         --gold: #D8C070;
+        --mayu-leg: #FFFFFF;
+        --mayu-y: #7FB6CE;
         --chip-a-fg: #E89A86;  --chip-a-bg: #3A1F1A;
         --chip-b-fg: #9FB8E0;  --chip-b-bg: #1E2A3E;
         --chip-pre-fg: #93C7A0; --chip-pre-bg: #1C2F21;
@@ -77,6 +81,8 @@
       --accent-strong: #F09A88;
       --accent-soft: #3A1F1A;
       --gold: #D8C070;
+      --mayu-leg: #FFFFFF;
+      --mayu-y: #7FB6CE;
       --chip-a-fg: #E89A86;  --chip-a-bg: #3A1F1A;
       --chip-b-fg: #9FB8E0;  --chip-b-bg: #1E2A3E;
       --chip-pre-fg: #93C7A0; --chip-pre-bg: #1C2F21;
@@ -138,7 +144,9 @@
       z-index: 10;
     }
     [data-tip]:hover::after, [data-tip]:focus::after { opacity: 1; visibility: visible; }
-    .lab { border-bottom: 1.5px dotted var(--accent); }
+    .lab { border-bottom: 1.5px dotted var(--accent); white-space: normal; }
+    .lab-name { white-space: nowrap; }  /* keeps the icon on the same line as the name */
+    .lab-icon { height: 0.95em; width: auto; margin: 0 0.28em 0 0.1em; vertical-align: -0.1em; }
 
     /* ---------- Top bar ---------- */
     .topbar {
@@ -705,7 +713,7 @@
             <section class="section" id="about">
                 <h2 class="section-title">About</h2>
                 <div class="prose">
-                    <p>Currently, I'm a <b>Research Staff</b> at Singapore Management University, and I will join the <b>Data Science and Analytics (DSA) Thrust</b> at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a> as an <b>Assistant Professor</b> in January 2027, where I will lead the <b class="lab" tabindex="0" data-tip="MAYU is from the pinyin of a Yu-Gi-Oh! archetype, Code Talker — someone who speaks code. And my wife's name also ends with YU.">MAYU Lab</b>.</p>
+                    <p>Currently, I'm a <b>Research Staff</b> at Singapore Management University, and I will join the <b>Data Science and Analytics (DSA) Thrust</b> at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a> as an <b>Assistant Professor</b> in January 2027, where I will lead the <span class="lab-name"><svg class="lab-icon" viewBox="3.5 7 41 34" fill="none" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 11L24 25L35.5 11M24 25L24 37" stroke="var(--mayu-y)"/><path d="M7.5 37L12.5 11M40.5 37L35.5 11" stroke="var(--mayu-leg)"/></svg><b class="lab" tabindex="0" data-tip="MAYU is from the pinyin of a Yu-Gi-Oh! archetype, Code Talker — someone who speaks code. And my wife's name also ends with YU.">MAYU Lab</b></span>.</p>
                     <p>I received my PhD from Singapore Management University, supervised by <a href="http://www.mysmu.edu/faculty/davidlo/"><b>Prof. David Lo</b></a>, and I was fortunate to be co-advised by <a href="https://lilicoding.github.io/"><b>Prof. Li Li</b></a> and <a href="https://xiaoningdu.github.io/"><b>Prof. Xiaoning Du</b></a>. Prior to that, I received my Bachelor's and Master's degrees from Tongji University, and worked as a Research Assistant at ShanghaiTech University and The Hong Kong Polytechnic University.</p>
                     <p>My research lies at the intersection of software engineering and artificial intelligence. My mission is to engineer <b>a software ecosystem natively designed for both human developers and AI coders</b>, aiming to maximize the productivity of both.</p>
                     <p>I am recruiting <b>self-motivated PhD/MPhil students and Research Assistants (RAs)</b> to join my group. If you are interested, please <a href="mailto:zhensuuu@gmail.com?subject=Prospective%20student%2FRA">email me</a> with your CV.</p>
